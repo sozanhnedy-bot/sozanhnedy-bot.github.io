@@ -1,1 +1,4 @@
-
+User-agent: *
+Allow: /
+Disallow: /-/api/
+Sitemap: https://sozanhnedy-bot.github.io/-/sitemap.xml
